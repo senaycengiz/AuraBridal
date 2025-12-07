@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>AuraBridal - Duyurular & Kampanyalar</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="duyuru, kampanya, fırsat, gelinlik, bindallı" name="keywords">
+    <meta content="AuraBridal duyurular, kampanyalar ve fırsatlar" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        .page-header {
+            background: #ffe6f0;
+            padding: 40px 0;
+        }
+        .page-header h1 {
+            font-weight: 700;
+            color: #d81b60;
+            letter-spacing: .03em;
+        }
+        .page-header p {
+            margin-bottom: 0;
+            color: #555;
+        }
+
+        .duyuru-card {
+            background: #fff;
+            border-radius: 16px;
+            border: 1px solid #ffe0ef;
+            box-shadow: 0 8px 20px rgba(255, 182, 193, 0.25);
+            padding: 18px 20px;
+            margin-bottom: 18px;
+        }
+        .duyuru-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 500;
+            background: #fff0f7;
+            color: #c2185b;
+            margin-right: 8px;
+        }
+        .duyuru-date {
+            font-size: 12px;
+            color: #777;
+        }
+        .duyuru-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 6px;
+            margin-bottom: 6px;
+            color: #333;
+        }
+        .duyuru-text {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .duyuru-img {
+            border-radius: 12px;
+            max-height: 120px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <div class="container-fluid">
+        <div class="row bg-secondary py-2 px-xl-5">
+            <div class="col-lg-6 d-none d-lg-block">
+                <div class="d-inline-flex align-items-center">
+                    <a class="text-dark" href="">FAQs</a>
+                    <span class="text-muted px-2">|</span>
+                    <a class="text-dark" href="">Destek</a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center text-lg-right">
+                <div class="d-inline-flex align-items-center">
+                    <a class="text-dark px-2" href="#"><i class="fab fa-instagram"></i></a>
+                    <a class="text-dark px-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a class="text-dark px-2" href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center py-3 px-xl-5">
+            <div class="col-lg-3 d-none d-lg-block">
+                <a href="index.html" class="text-decoration-none">
+                    <h1 class="m-0 display-5 font-weight-semi-bold">
+                        <span class="text-primary font-weight-bold border px-3 mr-1">A</span>AuraBridal
+                    </h1>
+                </a>
+            </div>
+            <div class="col-lg-6 col-6 text-left">
+                <form action="">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Aradığınız ürünü yazın">
+                        <div class="input-group-append">
+                            <span class="input-group-text bg-transparent text-primary">
+                                <i class="fa fa-search"></i>
+                            </span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="col-lg-3 col-6 text-right">
+                <a href="#" class="btn border">
+                    <i class="fas fa-heart text-primary"></i>
+                    <span class="badge">0</span>
+                </a>
+                <a href="#" class="btn border">
+                    <i class="fas fa-shopping-cart text-primary"></i>
+                    <span class="badge">0</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="row border-top px-xl-5">
+            <div class="col-lg-12">
+                <nav class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0">
+                    <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                        <div class="navbar-nav mr-auto py-0">
+                            <a href="index.html" class="nav-item nav-link">Anasayfa</a>
+                            <a href="about.html" class="nav-item nav-link">Hakkımızda</a>
+                            <a href="mission.html" class="nav-item nav-link">Misyon & Vizyon</a>
+                            <a href="istatistik.html" class="nav-item nav-link">Sayılarla AuraBridal</a>
+                            <a href="contact.html" class="nav-item nav-link">İletişim</a>
+
+                            <div class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Ürünlerimiz</a>
+                                <div class="dropdown-menu rounded-0 m-0">
+                                    <a href="gelinlikler.html" class="dropdown-item">Gelinlikler</a>
+                                    <a href="bindallilar.html" class="dropdown-item">Bindallılar</a>
+                                    <a href="nisan-elbiseleri.html" class="dropdown-item">Nişan & Düğün Elbiseleri</a>
+                                </div>
+                            </div>
+
+                            <a href="birimlerimiz.html" class="nav-item nav-link">Birimlerimiz</a>
+                            <a href="duyurular.html" class="nav-item nav-link active"> Duyurular</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <!-- NAVBAR SONU -->
+
+    <!-- SAYFA BAŞLIK ALANI -->
+    <div class="page-header text-center">
+        <div class="container">
+            <h1>Duyurular & Kampanyalar</h1>
+            <p>Tüm kampanya, fırsat ve duyurularımızı buradan takip edebilirsiniz.</p>
+        </div>
+    </div>
+
+    <!-- DUYURULAR LİSTESİ (EN YENİ ÜSTTE) -->
+    <div class="container py-5">
+       
+               <p class="mb-4" style="font-size:14px; color:#666;">
+            Aşağıdaki duyurular <strong>en yeniden en eskiye</strong> doğru sıralanmıştır.
+        </p>
+
+        <!-- Duyuru 7 (EN YENİ) -->
+        <div class="duyuru-card">
+            <div class="row">
+                <div class="col-md-9">
+                    <span class="duyuru-badge">Etkinlik</span>
+                    <span class="duyuru-date">20.02.2026</span>
+                    <div class="duyuru-title">Bindallı Özel Çekim Etkinliği 📸</div>
+                    <div class="duyuru-text">
+                        Kına gecesi konsept çekimleri için profesyonel fotoğrafçılar ile iş birliği yapıyoruz.
+                        Bindallı kiralayan müşterilerimize çekim hizmetinde özel indirimler sunuluyor.
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm"
+                            data-toggle="modal" data-target="#duyuru7Modal">
+                        Detayları Gör
+                    </button>
+                </div>
+                <div class="col-md-3 d-none d-md-block text-right">
+                    <img src="img/duyuru7.jpg" alt="Bindallı Çekim Etkinliği" class="img-fluid duyuru-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Duyuru 6 -->
+        <div class="duyuru-card">
+            <div class="row">
+                <div class="col-md-9">
+                    <span class="duyuru-badge">Kampanya</span>
+                    <span class="duyuru-date">01.12.2025</span>
+                    <div class="duyuru-title">Kış Sezonu Gelinlik Kampanyası Başladı ❄️</div>
+                    <div class="duyuru-text">
+                        Seçili gelinlik modellerinde %25’e varan indirim fırsatı! Kış sezonuna özel prenses ve
+                        Helen modellerinde avantajlı fiyatlar sizi bekliyor.
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm"
+                            data-toggle="modal" data-target="#duyuru6Modal">
+                        Detayları Gör
+                    </button>
+                </div>
+                <div class="col-md-3 d-none d-md-block text-right">
+                    <img src="img/duyuru6.jpg" alt="Kış Sezonu Kampanyası" class="img-fluid duyuru-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Duyuru 5 -->
+        <div class="duyuru-card">
+            <div class="row">
+                <div class="col-md-9">
+                    <span class="duyuru-badge">Duyuru</span>
+                    <span class="duyuru-date">10.11.2025</span>
+                    <div class="duyuru-title">Yeni Kocaeli Mağazamız Açıldı!</div>
+                    <div class="duyuru-text">
+                        AuraBridal artık Kocaeli’de! Açılışa özel ilk 50 müşteriye %20 indirim hediyemiz var.
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm"
+                            data-toggle="modal" data-target="#duyuru5Modal">
+                        Detayları Gör
+                    </button>
+                </div>
+                <div class="col-md-3 d-none d-md-block text-right">
+                    <img src="img/duyuru5.jpg" alt="Yeni Mağaza Açılışı" class="img-fluid duyuru-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Duyuru 4 -->
+        <div class="duyuru-card">
+            <div class="row">
+                <div class="col-md-9">
+                    <span class="duyuru-badge">Etkinlik</span>
+                    <span class="duyuru-date">25.10.2025</span>
+                    <div class="duyuru-title">AuraBridal Defile Daveti 🎀</div>
+                    <div class="duyuru-text">
+                        Kocaeli Kongre Merkezi’nde gerçekleşecek özel defilemize davetlisiniz.
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm"
+                            data-toggle="modal" data-target="#duyuru4Modal">
+                        Detayları Gör
+                    </button>
+                </div>
+                <div class="col-md-3 d-none d-md-block text-right">
+                    <img src="img/duyuru4.jpg" alt="Defile Daveti" class="img-fluid duyuru-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Duyuru 3 -->
+        <div class="duyuru-card">
+            <div class="row">
+                <div class="col-md-9">
+                    <span class="duyuru-badge">Paket Fırsatı</span>
+                    <span class="duyuru-date">05.10.2025</span>
+                    <div class="duyuru-title">Düğün Hazırlık Paketleri Başladı</div>
+                    <div class="duyuru-text">
+                        Tek pakette gelinlik, duvak, ayakkabı ve aksesuar uyumunu birlikte yakalayın.
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm"
+                            data-toggle="modal" data-target="#duyuru3Modal">
+                        Detayları Gör
+                    </button>
+                </div>
+                <div class="col-md-3 d-none d-md-block text-right">
+                    <img src="img/duyuru3.jpg" alt="Düğün Hazırlık Paketi" class="img-fluid duyuru-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Duyuru 2 -->
+        <div class="duyuru-card">
+            <div class="row">
+                <div class="col-md-9">
+                    <span class="duyuru-badge">Kampanya</span>
+                    <span class="duyuru-date">01.10.2025</span>
+                    <div class="duyuru-title">Bindallı Modellerinde %15 İndirim!</div>
+                    <div class="duyuru-text">
+                        Ekim ayı boyunca seçili bindallı modellerinde özel indirim fırsatı sizi bekliyor.
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm"
+                            data-toggle="modal" data-target="#duyuru2Modal">
+                        Detayları Gör
+                    </button>
+                </div>
+                <div class="col-md-3 d-none d-md-block text-right">
+                    <img src="img/duyuru2.jpg" alt="Bindallı İndirimi" class="img-fluid duyuru-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Duyuru 1 (en eski) -->
+        <div class="duyuru-card">
+            <div class="row">
+                <div class="col-md-9">
+                    <span class="duyuru-badge">Duyuru</span>
+                    <span class="duyuru-date">15.09.2025</span>
+                    <div class="duyuru-title">Yeni Sezon Koleksiyonumuz Çıktı!</div>
+                    <div class="duyuru-text">
+                        2025 İlkbahar–Yaz gelinlik koleksiyonumuz mağazalarımızda ve online satışta yayında.
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm"
+                            data-toggle="modal" data-target="#duyuru1Modal">
+                        Detayları Gör
+                    </button>
+                </div>
+                <div class="col-md-3 d-none d-md-block text-right">
+                    <img src="img/duyuru1.jpg" alt="Yeni Koleksiyon" class="img-fluid duyuru-img">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALLAR (index.html’de kullandıklarının aynısı) -->
+
+    <!-- Duyuru 1 Modal -->
+    <div class="modal fade" id="duyuru1Modal" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Yeni Sezon Koleksiyonumuz Çıktı!</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="img/duyuru1.jpg" class="img-fluid mb-3" alt="Yeni Koleksiyon">
+            <p>
+              AuraBridal 2025 İlkbahar–Yaz gelinlik koleksiyonu zarafet, sade çizgiler ve modern dokunuşları bir araya getiriyor.  
+              Yeni tasarımlarımızı mağazalarımızda ve online satışta inceleyebilirsiniz.
+            </p>
+            <ul>
+              <li>Yeni model sayısı: 42</li>
+              <li>Özel tasarım randevuları açıldı.</li>
+              <li>PDF kataloğu görüntülemek için aşağıdaki bağlantıyı kullanın.</li>
+            </ul>
+            <a href="files/duyuru1.pdf" target="_blank" class="btn btn-outline-primary btn-sm">PDF Kataloğu Görüntüle</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Duyuru 2 Modal -->
+    <div class="modal fade" id="duyuru2Modal" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Bindallı Modellerinde %15 İndirim!</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="img/duyuru2.jpg" class="img-fluid mb-3" alt="Bindallı İndirimi">
+            <p>
+              Tüm geleneksel bindallı modellerimizde %15 indirim fırsatı başladı!  
+              İndirim 1–30 Ekim tarihleri arasında tüm mağazalarımızda geçerlidir.
+            </p>
+            <p>
+              <b>Kapsam:</b> Kırmızı Kadife, Mor Osmanlı, Zümrüt Taşlı modeller dahil.  
+              <b>Belge:</b> <a href="files/duyuru2.docx" target="_blank">Kampanya Şartları (Word Belgesi)</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Duyuru 3 Modal -->
+    <div class="modal fade" id="duyuru3Modal" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Düğün Hazırlık Paketleri Başladı</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="img/duyuru3.jpg" class="img-fluid mb-3" alt="Düğün Hazırlık Paketi">
+            <p>
+              Tek pakette düğün hazırlığınızın tüm detaylarını çözüyoruz!  
+              Gelinlik, duvak, ayakkabı ve aksesuar uyumlu kombinleri bir arada sunuyoruz.
+            </p>
+            <ul>
+              <li>Paket 1: Klasik Beyaz – ₺65.000</li>
+              <li>Paket 2: Prenses Şıklığı – ₺82.000</li>
+              <li>Paket 3: Modern Sade – ₺59.000</li>
+            </ul>
+            <a href="files/duyuru3.pdf" target="_blank" class="btn btn-outline-primary btn-sm">Detaylı Broşür (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Duyuru 4 Modal -->
+    <div class="modal fade" id="duyuru4Modal" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">AuraBridal Defile Daveti 🎀</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="img/duyuru4.jpg" class="img-fluid mb-3" alt="Defile Daveti">
+            <p>
+              Kasım ayında Kocaeli Kongre Merkezi’nde gerçekleşecek özel AuraBridal Defile’mize davetlisiniz!  
+              Yeni koleksiyonumuzdan özel parçalar ilk kez bu etkinlikte tanıtılacak.
+            </p>
+            <p><b>Tarih:</b> 25 Kasım 2025<br>
+            <b>Yer:</b> Kocaeli Kongre Merkezi<br>
+            <b>Katılım:</b> Ücretsiz – <a href="files/duyuru4.pdf" target="_blank">Davetiyeyi indir</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Duyuru 5 Modal -->
+    <div class="modal fade" id="duyuru5Modal" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Yeni Kocaeli Mağazamız Açıldı!</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="img/duyuru5.jpg" class="img-fluid mb-3" alt="Yeni Mağaza Açılışı">
+            <p>
+              AuraBridal artık Kocaeli’de!  
+              Yeni mağazamızla birlikte gelin adaylarına daha yakın, daha ulaşılabilir hizmet sunuyoruz.
+            </p>
+            <p>
+              <b>Adres:</b> Yenişehir Mah. Doğu Kışla Cad. No:45 İzmit / Kocaeli  
+              <br><b>Açılış Hediyesi:</b> İlk 50 müşteriye %20 indirim!
+            </p>
+            <a href="files/duyuru5.pdf" target="_blank" class="btn btn-outline-primary btn-sm">Basın Bülteni (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+<div class="modal fade" id="duyuru6Modal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Kış Sezonu Gelinlik Kampanyası Başladı ❄️</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <img src="img/duyuru6.jpg" class="img-fluid mb-3">
+        <p>Kış sezonuna özel olarak tüm prenses ve Helen modeli gelinliklerde %25’e varan indirim fırsatı başladı!  
+        Kampanya stoklarla sınırlıdır.</p>
+
+        <ul>
+          <li>Kampanya süresi: 1 Aralık – 15 Ocak</li>
+          <li>Online randevu alanlara ek %5 indirim</li>
+        </ul>
+
+        <a href="files/duyuru6.pdf" target="_blank" class="btn btn-outline-primary btn-sm">PDF Detayı</a>
+        <a href="files/duyuru6.docx" target="_blank" class="btn btn-outline-secondary btn-sm">Word Dosyası</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="duyuru7Modal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Bindallı Özel Çekim Etkinliği 📸</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <img src="img/duyuru7.jpg" class="img-fluid mb-3">
+        <p>AuraBridal, özel kına çekimleri için profesyonel fotoğrafçılarla anlaşma sağlamıştır.  
+        Bindallı kiralayan müşterilerimize çekim hizmetinde özel indirimler sunulmaktadır.</p>
+
+        <ul>
+          <li>Etkinlik Tarihi: 5 – 20 Şubat</li>
+          <li>Ücretsiz deneme çekimi</li>
+          <li>Albüm + video paketi indirimli</li>
+        </ul>
+
+        <a href="files/duyuru7.pdf" class="btn btn-outline-primary btn-sm" target="_blank">PDF Detayı</a>
+        <a href="files/duyuru7.docx" class="btn btn-outline-secondary btn-sm" target="_blank">Word Dosyası</a>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    <div class="container-fluid bg-secondary text-dark mt-5 pt-5">
+        
+   <!-- Footer Start -->
+<div class="container-fluid bg-secondary text-dark mt-5 pt-5">
+  <div class="row px-xl-5 pt-5">
+    <!-- Firma Bilgisi -->
+    <div class="col-lg-4 col-md-12 mb-5 pr-3 pr-xl-5">
+      <a href="index.html" class="text-decoration-none">
+        <h1 class="mb-4 display-5 font-weight-semi-bold">
+          <span class="text-primary font-weight-bold border border-white px-3 mr-1">A</span>AuraBridal
+        </h1>
+      </a>
+      <p>
+        AuraBridal, her kadının hayalindeki zarafeti gerçeğe dönüştürmeyi amaçlayan,  
+        modern ve klasik çizgileri bir araya getiren bir tasarım markasıdır.
+      </p>
+      <p class="mb-2"><i class="fa fa-map-marker-alt text-primary mr-3"></i>Yenişehir Mah. Doğu Kışla Cad. No:45 İzmit / Kocaeli</p>
+      <p class="mb-2"><i class="fa fa-envelope text-primary mr-3"></i>info@aurabridal.com</p>
+      <p class="mb-0"><i class="fa fa-phone-alt text-primary mr-3"></i>+90 (262) 123 45 67</p>
+    </div>
+
+    <!-- Hızlı Erişim -->
+    <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
+      <h5 class="font-weight-bold text-dark mb-4">Hızlı Erişim</h5>
+      <div class="d-flex flex-column justify-content-start">
+        <a class="text-dark mb-2" href="index.html"><i class="fa fa-angle-right mr-2"></i>Anasayfa</a>
+        <a class="text-dark mb-2" href="about.html"><i class="fa fa-angle-right mr-2"></i>Hakkımızda</a>
+        <a class="text-dark mb-2" href="mission.html"><i class="fa fa-angle-right mr-2"></i>Misyon & Vizyon</a>
+        <a class="text-dark mb-2" href="duyurular.html"><i class="fa fa-angle-right mr-2"></i>Duyurular</a>
+        <a class="text-dark mb-2" href="contact.html"><i class="fa fa-angle-right mr-2"></i>İletişim</a>
+      </div>
+    </div>
+
+    <!-- Ürün Kategorileri -->
+    <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
+      <h5 class="font-weight-bold text-dark mb-4">Kategoriler</h5>
+      <div class="d-flex flex-column justify-content-start">
+        <a class="text-dark mb-2" href="gelinlikler.html"><i class="fa fa-angle-right mr-2"></i>Gelinlikler</a>
+        <a class="text-dark mb-2" href="bindallilar.html"><i class="fa fa-angle-right mr-2"></i>Bindallılar</a>
+        <a class="text-dark mb-2" href="nisan-elbiseleri.html"><i class="fa fa-angle-right mr-2"></i>Nişan & Düğün Elbiseleri</a>
+        
+      </div>
+    </div>
+
+    <!-- Bülten -->
+    <div class="col-lg-4 col-md-12 mb-5">
+      <h5 class="font-weight-bold text-dark mb-4">Bülten</h5>
+      <p>Yeni koleksiyonlar, defile duyuruları ve özel fırsatlar için AuraBridal bültenine abone olun 💌</p>
+      <form action="">
+        <div class="form-group">
+          <input type="text" class="form-control border-0 py-3 mb-2" placeholder="Adınız Soyadınız" required />
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-control border-0 py-3 mb-2" placeholder="E-posta adresiniz" required />
+        </div>
+        <button class="btn btn-primary btn-block border-0 py-3" type="submit">Abone Ol</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Alt Bilgi -->
+  <div class="row border-top border-light mx-xl-5 py-4">
+    <div class="col-md-6 px-xl-0">
+      <p class="mb-md-0 text-center text-md-left text-dark">
+        &copy; <a class="text-dark font-weight-semi-bold" href="#">AuraBridal</a> – Tüm Hakları Saklıdır.  
+        <br>Web Tasarım: <span class="font-weight-semi-bold">Şenay Cengiz</span> | 2025  
+      </p>
+    </div>
+    <div class="col-md-6 px-xl-0 text-center text-md-right">
+      <img class="img-fluid" src="img/payments.png" alt="Ödeme Yöntemleri">
+    </div>
+  </div>
+</div>
+<!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

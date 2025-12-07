@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>AuraBridal | Admin Paneli</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 4 -->
+  <link rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+
+  <style>
+    :root{
+      --pink-main:#e83e8c;
+      --pink-soft:#fde9f2;
+      --pink-soft-2:#fdf4f9;
+      --dark:#333;
+    }
+
+    *{ box-sizing:border-box; }
+
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(180deg,#fff,#fdf4f9);
+      color:var(--dark);
+    }
+
+    /* ÜST BAR */
+    .admin-topbar{
+      background:#fff;
+      border-bottom:1px solid #f3c1dd;
+      box-shadow:0 2px 6px rgba(0,0,0,0.03);
+      padding:10px 25px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      position:sticky;
+      top:0;
+      z-index:20;
+    }
+    .admin-brand{
+      display:flex;
+      align-items:center;
+    }
+    .admin-logo-box{
+      width:40px;
+      height:40px;
+      border-radius:50%;
+      background:var(--pink-main);
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:600;
+      margin-right:10px;
+      box-shadow:0 3px 8px rgba(232,62,140,0.4);
+    }
+    .admin-title{
+      font-weight:600;
+      font-size:18px;
+    }
+    .admin-subtitle{
+      font-size:12px;
+      color:#888;
+    }
+
+    .admin-top-right{
+      display:flex;
+      align-items:center;
+      font-size:13px;
+      color:#666;
+    }
+    .admin-top-right a{
+      color:var(--pink-main);
+      text-decoration:none;
+      font-weight:500;
+    }
+    .admin-top-right i{
+      margin-right:5px;
+    }
+
+    /* ANA ALAN */
+    .admin-wrapper{
+      padding:25px 25px 35px;
+    }
+
+    .admin-row{
+      display:flex;
+      flex-wrap:wrap;
+    }
+
+    /* SOL MENÜ (KART GİBİ) */
+    .admin-sidebar{
+      flex:0 0 260px;
+      max-width:260px;
+      padding-right:15px;
+      margin-bottom:20px;
+    }
+
+    .sidebar-card{
+      background:#fff;
+      border-radius:12px;
+      border:1px solid #f5c7df;
+      padding:18px 16px;
+      box-shadow:0 4px 15px rgba(232,62,140,0.05);
+    }
+
+    .sidebar-title{
+      font-size:13px;
+      text-transform:uppercase;
+      letter-spacing:.5px;
+      color:#999;
+      margin-bottom:10px;
+      font-weight:500;
+    }
+
+    .sidebar-nav a{
+      display:flex;
+      align-items:center;
+      padding:8px 10px;
+      margin-bottom:4px;
+      font-size:14px;
+      color:#555;
+      border-radius:8px;
+      text-decoration:none;
+      transition:.2s;
+    }
+    .sidebar-nav a i{
+      width:20px;
+      font-size:14px;
+      margin-right:8px;
+    }
+
+    .sidebar-nav a.active,
+    .sidebar-nav a:hover{
+      background:var(--pink-soft);
+      color:var(--pink-main);
+    }
+
+    .sidebar-footer-link{
+      margin-top:12px;
+      font-size:13px;
+      color:#c0392b;
+      text-decoration:none;
+      display:flex;
+      align-items:center;
+    }
+    .sidebar-footer-link i{ margin-right:6px; }
+
+    /* SAĞ KISIM */
+    .admin-content{
+      flex:1;
+      min-width:0;
+      padding-left:15px;
+    }
+
+    .content-header h3{
+      font-weight:600;
+      margin-bottom:4px;
+    }
+    .content-header small{
+      color:#888;
+      font-size:13px;
+    }
+
+    .card-main{
+      border-radius:14px;
+      border:1px solid #f3c1dd;
+      box-shadow:0 6px 20px rgba(232,62,140,0.07);
+      overflow:hidden;
+      background:#fff;
+    }
+
+    .card-main-header{
+      background:linear-gradient(90deg,#fcd6eb,#f9a8d4);
+      padding:14px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      color:#5b2140;
+    }
+    .card-main-header .left{
+      display:flex;
+      align-items:center;
+    }
+    .card-main-header i{
+      font-size:18px;
+      margin-right:8px;
+    }
+    .card-main-header h5{
+      margin:0;
+      font-weight:600;
+    }
+    .badge-durum{
+      background:rgba(255,255,255,0.75);
+      font-size:11px;
+      padding:4px 10px;
+      border-radius:20px;
+      font-weight:500;
+    }
+
+    .card-main-body{
+      padding:18px 20px 20px;
+    }
+
+    .section-hint{
+      font-size:12px;
+      color:#999;
+      margin-bottom:15px;
+    }
+
+    .form-label{
+      font-size:13px;
+      font-weight:500;
+      color:#444;
+    }
+    .form-control,
+    .custom-select{
+      border-radius:8px;
+      border-color:#f0b6d3;
+      font-size:14px;
+    }
+    .form-control:focus,
+    .custom-select:focus{
+      border-color:var(--pink-main);
+      box-shadow:0 0 0 0.15rem rgba(232,62,140,0.25);
+    }
+
+    textarea.form-control{
+      resize:vertical;
+    }
+
+    .sub-card{
+      border-radius:10px;
+      border:1px dashed #f3b3d0;
+      background:#fff9fc;
+      padding:12px 14px 10px;
+      margin-top:10px;
+    }
+    .sub-card-title{
+      font-size:13px;
+      font-weight:600;
+      margin-bottom:6px;
+    }
+    .note-text{
+      font-size:11px;
+      color:#999;
+    }
+
+    .btn-draft{
+      background:#adb5bd;
+      color:#fff;
+      border:none;
+      border-radius:20px;
+      padding:8px 16px;
+      font-size:13px;
+    }
+    .btn-publish{
+      background:var(--pink-main);
+      color:#fff;
+      border:none;
+      border-radius:20px;
+      padding:8px 18px;
+      font-size:13px;
+      box-shadow:0 4px 10px rgba(232,62,140,0.4);
+    }
+    .btn-draft:hover{ background:#91979e; color:#fff; }
+    .btn-publish:hover{ background:#d63384; color:#fff; }
+
+    @media (max-width: 992px){
+      .admin-wrapper{ padding:20px 15px 30px; }
+      .admin-sidebar{
+        flex:0 0 100%;
+        max-width:100%;
+        padding-right:0;
+        margin-bottom:15px;
+      }
+      .admin-content{
+        padding-left:0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ÜST BAR -->
+<div class="admin-topbar">
+  <div class="admin-brand">
+    <div class="admin-logo-box">A</div>
+    <div>
+      <div class="admin-title">AuraBridal Admin</div>
+      <div class="admin-subtitle">Gelinlik & Bindallı Yönetim Paneli</div>
+    </div>
+  </div>
+
+  <div class="admin-top-right">
+    <i class="far fa-user"></i> Admin kullanıcısı | 
+    &nbsp;<a href="index.html"><i class="fas fa-home"></i> Siteye Git</a>
+  </div>
+</div>
+
+<!-- ANA KISIM -->
+<div class="admin-wrapper">
+  <div class="admin-row">
+
+    <!-- SOL MENÜ -->
+    <aside class="admin-sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-title">Menü</div>
+        <nav class="sidebar-nav">
+          <a href="admin-panel.html"><i class="fas fa-bullhorn"></i>Duyurular & Kampanyalar</a>
+          <a href="admin-gelinlik.html"><i class="fas fa-gem"></i>Gelinlik Yönetimi</a>
+          <a href="admin-bindalli.html"><i class="fas fa-crown"></i>Bindallı Yönetimi</a>
+          <a href="admin-siparisler.html"><i class="fas fa-shopping-bag"></i>Siparişler</a>
+          <a href="admin-mesajlar.html" class="active"><i class="fas fa-envelope-open-text"></i>Mesajlar</a>
+        </nav>
+
+        <a href="index.html" class="sidebar-footer-link">
+          <i class="fas fa-arrow-left"></i> Siteye Dön
+        </a>
+      </div>
+    </aside>
+
+    <!-- SAĞ İÇERİK -->
+    <main class="admin-content">
+
+      <div class="content-header mb-3">
+        <h3>Müşteri Mesajları</h3>
+       
+      </div>
+
+      <div class="card-main mb-4">
+        <div class="card-main-header">
+          <div class="left">
+            <i class="fas fa-inbox"></i>
+            <h5>Gelen Kutusu (Örnek)</h5>
+          </div>
+        </div>
+        <div class="card-main-body">
+
+          <!-- Mesaj 1 -->
+          <div class="sub-card mb-2">
+            <div class="d-flex justify-content-between">
+              <div>
+                <strong>Ayşe Yılmaz</strong>  
+                <span class="note-text ml-1">&lt;ayse@example.com&gt;</span>
+              </div>
+              <span class="note-text">05.12.2025 14:32</span>
+            </div>
+            <p class="mb-1" style="font-size:13px;">
+              Merhaba, 10 Mart için prova randevusu almak istiyorum. Dantelli prenses modelleri
+              denemek istiyorum. Müsait günlerinizi paylaşabilir misiniz?
+            </p>
+            <button class="btn btn-sm btn-outline-secondary"
+              onclick="alert('Demo: cevap yazma fonksiyonu yok.')">
+              Cevapla (Demo)
+            </button>
+          </div>
+
+          <!-- Mesaj 2 -->
+          <div class="sub-card mb-2">
+            <div class="d-flex justify-content-between">
+              <div>
+                <strong>Elif Demir</strong>
+                <span class="note-text ml-1">&lt;elif@example.com&gt;</span>
+              </div>
+              <span class="note-text">04.12.2025 11:05</span>
+            </div>
+            <p class="mb-1" style="font-size:13px;">
+              Kırmızı kadife bindallı modelinizin 40 beden stok durumu hakkında bilgi alabilir miyim?
+            </p>
+            <button class="btn btn-sm btn-outline-secondary"
+              onclick="alert('Demo: cevap yazma fonksiyonu yok.')">
+              Cevapla (Demo)
+            </button>
+          </div>
+
+          <!-- Mesaj 3 -->
+          <div class="sub-card">
+            <div class="d-flex justify-content-between">
+              <div>
+                <strong>Zeynep Kaya</strong>
+                <span class="note-text ml-1">&lt;zeynep@example.com&gt;</span>
+              </div>
+              <span class="note-text">03.12.2025 18:47</span>
+            </div>
+            <p class="mb-1" style="font-size:13px;">
+              Nişan elbiseleri için öğrenciler için ayrı bir indirim kampanyanız bulunuyor mu?
+            </p>
+            <button class="btn btn-sm btn-outline-secondary"
+              onclick="alert('Demo: cevap yazma fonksiyonu yok.')">
+              Cevapla (Demo)
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+<script>
+  
+</script>
+</body>
+</html>

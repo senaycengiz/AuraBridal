@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sayılarla AuraBridal</title>
+  <!-- Stil Dosyası -->
+  <link href="css/style.css" rel="stylesheet">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- 🩷 HEADER / NAVBAR -->
+  <<!-- 🌸 HEADER BAŞLANGICI -->
+<div class="container-fluid">
+  <!-- Üst Bar -->
+  <div class="row bg-secondary py-2 px-xl-5">
+    <div class="col-lg-6 d-none d-lg-block">
+      <div class="d-inline-flex align-items-center">
+        <a class="text-dark" href="">FAQs</a>
+        <span class="text-muted px-2">|</span>
+        <a class="text-dark" href="">Destek</a>
+      </div>
+    </div>
+    <div class="col-lg-6 text-center text-lg-right">
+      <div class="d-inline-flex align-items-center">
+        <a class="text-dark px-2" href="#"><i class="fab fa-instagram"></i></a>
+        <a class="text-dark px-2" href="#"><i class="fab fa-facebook-f"></i></a>
+        <a class="text-dark px-2" href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Logo + Arama + Sepet -->
+  <div class="row align-items-center py-3 px-xl-5">
+    <div class="col-lg-3 d-none d-lg-block">
+      <a href="index.html" class="text-decoration-none">
+        <h1 class="m-0 display-5 font-weight-semi-bold">
+          <span class="text-primary font-weight-bold border px-3 mr-1">A</span>AuraBridal
+        </h1>
+      </a>
+    </div>
+    <div class="col-lg-6 col-6 text-left">
+      <form action="">
+        <div class="input-group">
+          <input type="text" class="form-control" placeholder="Aradığınız ürünü yazın">
+          <div class="input-group-append">
+            <span class="input-group-text bg-transparent text-primary">
+              <i class="fa fa-search"></i>
+            </span>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="col-lg-3 col-6 text-right">
+      <a href="#" class="btn border">
+        <i class="fas fa-heart text-primary"></i>
+        <span class="badge">0</span>
+      </a>
+      <a href="#" class="btn border">
+        <i class="fas fa-shopping-cart text-primary"></i>
+        <span class="badge">0</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Ana Menü -->
+  <div class="row border-top px-xl-5">
+    <div class="col-lg-12">
+      <nav class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0">
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+          <div class="navbar-nav mr-auto py-0">
+            <a href="index.html" class="nav-item nav-link active">Anasayfa</a>
+            <a href="about.html" class="nav-item nav-link">Hakkımızda</a>
+            <a href="mission.html" class="nav-item nav-link">Misyon & Vizyon</a>
+            <a href="istatistik.html" class="nav-item nav-link">Sayılarla AuraBridal</a>
+            <a href="contact.html" class="nav-item nav-link">İletişim</a>
+
+            <!-- Alt Menü: Ürünler -->
+            <div class="nav-item dropdown">
+              <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Ürünlerimiz</a>
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="gelinlikler.html" class="dropdown-item">Gelinlikler</a>
+                <a href="bindallilar.html" class="dropdown-item">Bindallılar</a>
+                <a href="nisan-elbiseleri.html" class="dropdown-item">Nişan & Düğün Elbiseleri</a>
+              </div>
+            </div>
+
+            <!-- Alt Menü: Birimler -->
+            <div class="nav-item dropdown">
+              <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Birimlerimiz</a>
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="tasarim-ekibi.html" class="dropdown-item">Tasarım Ekibimiz</a>
+                <a href="magazalar.html" class="dropdown-item">Mağazalarımız</a>
+                <a href="destek.html" class="dropdown-item">Müşteri Destek</a>
+              </div>
+            </div>
+
+            <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+</div>
+<!-- 🌸 HEADER BİTİŞİ -->
+
+  <!-- 🩵 SAYIYLA AURABRIDAL GRAFİKLER -->
+  <div class="container text-center mb-5">
+    <h1 class="display-5 font-weight-semi-bold text-primary mb-3">Sayılarla AuraBridal</h1>
+    <p class="mb-5">Markamızın başarısını ve büyümesini sayılarla keşfedin 💍</p>
+  </div>
+
+  <div class="container my-5">
+    <div class="row">
+      <div class="col-lg-6 mb-5"><canvas id="gelinlikGrafik"></canvas></div>
+      <div class="col-lg-6 mb-5"><canvas id="magazaGrafik"></canvas></div>
+      <div class="col-lg-6 mb-5"><canvas id="musteriGrafik"></canvas></div>
+      <div class="col-lg-6 mb-5"><canvas id="memnuniyetGrafik"></canvas></div>
+    </div>
+  </div>
+
+ <!-- Footer Start -->
+<div class="container-fluid bg-secondary text-dark mt-5 pt-5">
+  <div class="row px-xl-5 pt-5">
+    <!-- Firma Bilgisi -->
+    <div class="col-lg-4 col-md-12 mb-5 pr-3 pr-xl-5">
+      <a href="index.html" class="text-decoration-none">
+        <h1 class="mb-4 display-5 font-weight-semi-bold">
+          <span class="text-primary font-weight-bold border border-white px-3 mr-1">A</span>AuraBridal
+        </h1>
+      </a>
+      <p>
+        AuraBridal, her kadının hayalindeki zarafeti gerçeğe dönüştürmeyi amaçlayan,  
+        modern ve klasik çizgileri bir araya getiren bir tasarım markasıdır.
+      </p>
+      <p class="mb-2"><i class="fa fa-map-marker-alt text-primary mr-3"></i>Yenişehir Mah. Doğu Kışla Cad. No:45 İzmit / Kocaeli</p>
+      <p class="mb-2"><i class="fa fa-envelope text-primary mr-3"></i>info@aurabridal.com</p>
+      <p class="mb-0"><i class="fa fa-phone-alt text-primary mr-3"></i>+90 (262) 123 45 67</p>
+    </div>
+
+    <!-- Hızlı Erişim -->
+    <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
+      <h5 class="font-weight-bold text-dark mb-4">Hızlı Erişim</h5>
+      <div class="d-flex flex-column justify-content-start">
+        <a class="text-dark mb-2" href="index.html"><i class="fa fa-angle-right mr-2"></i>Anasayfa</a>
+        <a class="text-dark mb-2" href="about.html"><i class="fa fa-angle-right mr-2"></i>Hakkımızda</a>
+        <a class="text-dark mb-2" href="mission.html"><i class="fa fa-angle-right mr-2"></i>Misyon & Vizyon</a>
+        <a class="text-dark mb-2" href="duyurular.html"><i class="fa fa-angle-right mr-2"></i>Duyurular</a>
+        <a class="text-dark mb-2" href="contact.html"><i class="fa fa-angle-right mr-2"></i>İletişim</a>
+      </div>
+    </div>
+
+    <!-- Ürün Kategorileri -->
+    <div class="col-lg-2 col-md-4 col-sm-6 mb-5">
+      <h5 class="font-weight-bold text-dark mb-4">Kategoriler</h5>
+      <div class="d-flex flex-column justify-content-start">
+        <a class="text-dark mb-2" href="gelinlikler.html"><i class="fa fa-angle-right mr-2"></i>Gelinlikler</a>
+        <a class="text-dark mb-2" href="bindallilar.html"><i class="fa fa-angle-right mr-2"></i>Bindallılar</a>
+        <a class="text-dark mb-2" href="nisan-elbiseleri.html"><i class="fa fa-angle-right mr-2"></i>Nişan & Düğün Elbiseleri</a>
+        
+      </div>
+    </div>
+
+    <!-- Bülten -->
+    <div class="col-lg-4 col-md-12 mb-5">
+      <h5 class="font-weight-bold text-dark mb-4">Bülten</h5>
+      <p>Yeni koleksiyonlar, defile duyuruları ve özel fırsatlar için AuraBridal bültenine abone olun 💌</p>
+      <form action="">
+        <div class="form-group">
+          <input type="text" class="form-control border-0 py-3 mb-2" placeholder="Adınız Soyadınız" required />
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-control border-0 py-3 mb-2" placeholder="E-posta adresiniz" required />
+        </div>
+        <button class="btn btn-primary btn-block border-0 py-3" type="submit">Abone Ol</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Alt Bilgi -->
+  <div class="row border-top border-light mx-xl-5 py-4">
+    <div class="col-md-6 px-xl-0">
+      <p class="mb-md-0 text-center text-md-left text-dark">
+        &copy; <a class="text-dark font-weight-semi-bold" href="#">AuraBridal</a> – Tüm Hakları Saklıdır.  
+        <br>Web Tasarım: <span class="font-weight-semi-bold">Şenay Cengiz</span> | 2025  
+      </p>
+    </div>
+    <div class="col-md-6 px-xl-0 text-center text-md-right">
+      <img class="img-fluid" src="img/payments.png" alt="Ödeme Yöntemleri">
+    </div>
+  </div>
+</div>
+<!-- Footer End -->
+
+  <!-- 🩷 Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    new Chart(document.getElementById('gelinlikGrafik'), {
+      type: 'bar',
+      data: {
+        labels: ['2021', '2022', '2023', '2024', '2025'],
+        datasets: [{
+          label: 'Satılan Gelinlik Sayısı',
+          data: [120, 180, 250, 310, 400],
+          backgroundColor: '#e6a9b7'
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } } }
+    });
+
+    new Chart(document.getElementById('magazaGrafik'), {
+      type: 'pie',
+      data: {
+        labels: ['İstanbul', 'Ankara', 'İzmir', 'Bursa', 'Kocaeli'],
+        datasets: [{
+          data: [35, 25, 20, 10, 10],
+          backgroundColor: ['#e6a9b7','#f1c6c9','#f6e2e6','#fddde6','#fef5f8']
+        }]
+      },
+      options: { plugins: { legend: { position: 'bottom' } } }
+    });
+
+    new Chart(document.getElementById('musteriGrafik'), {
+      type: 'line',
+      data: {
+        labels: ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran'],
+        datasets: [{
+          label: 'Yeni Müşteri Sayısı',
+          data: [50, 80, 120, 180, 220, 300],
+          borderColor: '#e6a9b7',
+          backgroundColor: 'rgba(230,169,183,0.3)',
+          fill: true
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { position: 'bottom' } } }
+    });
+
+    new Chart(document.getElementById('memnuniyetGrafik'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Çok Memnun', 'Memnun', 'Kararsız', 'Memnun Değil'],
+        datasets: [{
+          data: [70, 20, 7, 3],
+          backgroundColor: ['#e6a9b7','#f3c9d1','#f7e2e6','#fcebf0']
+        }]
+      },
+      options: { plugins: { legend: { position: 'bottom' } } }
+    });
+  </script>
+
+</body>
+</html>
